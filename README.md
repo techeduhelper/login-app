@@ -48,7 +48,7 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-https://github.com/techeduhelper/task2.0.git
+https://github.com/techeduhelper/login-app.git
 ```
 
 ### 2. Set Up MySQL Database
